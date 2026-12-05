@@ -1,3 +1,4 @@
+# Manually generate the Markdown and Word submission report.
 name: Create Submission Report Via GitHub Action
 
 on:
